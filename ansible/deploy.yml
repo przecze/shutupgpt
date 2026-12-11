@@ -27,7 +27,7 @@
 # =============================================================================
 
 - name: Deploy shutupgpt project
-  hosts: bluh
+  hosts: jans
   
   vars:
     project_dir: /srv/projects/shutupgpt
